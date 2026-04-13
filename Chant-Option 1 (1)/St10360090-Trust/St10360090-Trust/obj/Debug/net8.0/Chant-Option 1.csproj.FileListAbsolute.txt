@@ -1,0 +1,19 @@
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\bin\Debug\net8.0\Chant-Option 1.exe
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\bin\Debug\net8.0\Assets\ascii-art.txt
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\bin\Debug\net8.0\Chant-Option 1.deps.json
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\bin\Debug\net8.0\Chant-Option 1.runtimeconfig.json
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\bin\Debug\net8.0\Chant-Option 1.dll
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\bin\Debug\net8.0\Chant-Option 1.pdb
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\bin\Debug\net8.0\System.Speech.dll
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Speech.dll
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\obj\Debug\net8.0\Chant-Option 1.csproj.AssemblyReference.cache
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\obj\Debug\net8.0\Chant-Option 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\obj\Debug\net8.0\Chant-Option 1.AssemblyInfoInputs.cache
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\obj\Debug\net8.0\Chant-Option 1.AssemblyInfo.cs
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\obj\Debug\net8.0\Chant-Option 1.csproj.CoreCompileInputs.cache
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\obj\Debug\net8.0\Chant-Op.972DC09C.Up2Date
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\obj\Debug\net8.0\Chant-Option 1.dll
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\obj\Debug\net8.0\refint\Chant-Option 1.dll
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\obj\Debug\net8.0\Chant-Option 1.pdb
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\obj\Debug\net8.0\Chant-Option 1.genruntimeconfig.cache
+C:\Users\Student\Desktop\Chant-Option 1\Chant-Option 1\obj\Debug\net8.0\ref\Chant-Option 1.dll
